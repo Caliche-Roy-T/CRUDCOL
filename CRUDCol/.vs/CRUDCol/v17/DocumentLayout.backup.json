@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\views\\home\\estudiante_detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\views\\home\\estudiante_detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\models\\viewmodels\\estudiantevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\models\\viewmodels\\estudiantevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\models\\colegiocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\models\\colegiocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|c:\\users\\salon 206\\desktop\\ccgz\\crudcol\\crudcol\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{297FB538-7219-403E-AA56-0A1311F0CCEB}|CRUDCol\\CRUDCol.csproj|solutionrelative:crudcol\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estudiante_Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Views\\Home\\Estudiante_Detalle.cshtml",
+              "RelativeDocumentMoniker": "CRUDCol\\Views\\Home\\Estudiante_Detalle.cshtml",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Views\\Home\\Estudiante_Detalle.cshtml",
+              "RelativeToolTip": "CRUDCol\\Views\\Home\\Estudiante_Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T14:51:12.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EstudianteVM.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\ViewModels\\EstudianteVM.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Models\\ViewModels\\EstudianteVM.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\ViewModels\\EstudianteVM.cs",
+              "RelativeToolTip": "CRUDCol\\Models\\ViewModels\\EstudianteVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:42:06.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CRUDCol\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CRUDCol\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T12:51:49.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CRUDCol\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T13:31:38.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\Nota.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Models\\Nota.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\Nota.cs",
+              "RelativeToolTip": "CRUDCol\\Models\\Nota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T13:30:13.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\Estudiante.cs",
+              "RelativeToolTip": "CRUDCol\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T13:23:15.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Program.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Program.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Program.cs",
+              "RelativeToolTip": "CRUDCol\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T13:03:12.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\appsettings.json",
+              "RelativeDocumentMoniker": "CRUDCol\\appsettings.json",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\appsettings.json",
+              "RelativeToolTip": "CRUDCol\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T12:58:25.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ColegioContext.cs",
+              "DocumentMoniker": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\ColegioContext.cs",
+              "RelativeDocumentMoniker": "CRUDCol\\Models\\ColegioContext.cs",
+              "ToolTip": "C:\\Users\\SALON 206\\Desktop\\Ccgz\\CRUDCol\\CRUDCol\\Models\\ColegioContext.cs",
+              "RelativeToolTip": "CRUDCol\\Models\\ColegioContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwF0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:44:23.379Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

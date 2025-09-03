@@ -1,0 +1,47 @@
+﻿@model List<CRUDCol.Models.Estudiante>
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h5>Lista de estudiantes</h5>
+
+    </div>
+    <div class="card-body">
+    <a class="btn btn-success btn-sm"asp-action= Estudiante_Detalle asp-controller="=home" asp-route-idEstudiante="0">Crear Nuevo</a>
+<hr />
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th> Nombre</th>
+            <th> Apellido</th>
+            <th> Correo</th>
+            <th> Nota</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+                {
+                    <tr>
+                        <td>@item.Nombre</td>
+                        <td>@item.Apellido</td>
+                        <td>@item.Correo</td>
+                        <td>@item.Nota</td>
+                    <td>
+                                <a class="btn alert-primary btn-sm " asp-action="Estudiante_Detalle" asp-controller="=home" asp-route-idEstudiante="@item.Id"> Editar</a>
+                                <a class="btn alert-danger btn-sm " asp-action="Eliminar" asp-controller="=home" asp-route-idEstudiante="@item.Id"> Eliminar</a>
+                    </td>
+                </tr>
+                    
+                }
+            </tbody>
+</table>
+    </div>
+</div>
